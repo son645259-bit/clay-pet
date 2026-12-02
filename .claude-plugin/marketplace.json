@@ -1,0 +1,5 @@
+{
+  "name": "clay-pet",
+  "owner": { "name": "son645259-bit" },
+  "plugins": [{ "name": "clay-pet", "source": "./" }]
+}

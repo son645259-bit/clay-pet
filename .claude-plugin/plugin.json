@@ -1,0 +1,7 @@
+{
+  "name": "clay-pet",
+  "version": "0.1.0",
+  "description": "Warm clay look plus a lively animated mini Claude pet that reacts to what Claude is doing",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
